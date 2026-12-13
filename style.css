@@ -1,0 +1,187 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+
+    --bg-color: #f6f5f9;
+    --custom-text-color: #26222f;
+    --user-box: #898496;
+    --result-bg-color: #6d4fc2;
+
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: #e9e7ee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--custom-text-color);
+}
+
+
+
+
+/* calculator section  */
+
+.calculator{
+    width: 550px;
+    height: 300px;
+    background-color: var(--bg-color); 
+    padding: 1.2rem;  
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    color: var(--custom-text-color);
+
+}
+
+.bill-amount-section{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 8px;     
+    
+}
+
+.user-input{
+    width: 50%;
+    height: 30px;
+    font-size: 1rem;
+    border-radius: 4px;
+    padding: 1rem;
+    background-color: var(--user-box);
+    border: 2px solid var(--user-box);
+}
+
+.user-input::placeholder{
+    color: white;
+}
+
+
+/* overrides it only when has-border is added */
+.user-input.has-border{
+    outline: none;
+    background-color: var(--bg-color);
+    border:  3px solid var(--result-bg-color);
+}
+
+
+h3{
+    font-weight: normal;
+    margin-bottom: 3px;
+}
+
+
+
+.tip-select{
+    margin-bottom: 10px;
+
+}
+
+.btn-percentage{
+    width: 20%;
+    height: 30px;
+    background-color: var(--user-box);
+    color: white;
+    border-radius: 4px;
+    border: 2px solid var(--user-box);
+}
+
+.btn-percentage.addbgcolor{
+background-color: var(--result-bg-color);
+outline: none;
+border: none;
+
+}
+
+
+.people-title{
+    margin-top: 20px;
+}
+
+#btn-addperson,
+#btn-removeperson{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.6rem;
+    color: white;
+    border: 2px solid var(--user-box);
+    background-color: var(--user-box);
+
+}
+
+#people-count{
+    font-size: 1.5rem;
+    padding: 0.7rem;
+}
+
+
+
+
+/* result  section */
+
+.result{
+    width: 550px;
+    height: 250px;
+    background-color: var(--result-bg-color);
+    padding: 2rem;
+    color: white;
+    border-radius: 9px;
+    
+}
+
+.each-person-pays
+{
+    margin-top: 1rem;
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+
+.total-tip-amount{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+
+.bill-tip{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1rem;
+}
+
+.clear-btn{
+    display: block;
+     width: 500px;
+     height: 40px;
+     margin: 1rem auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
