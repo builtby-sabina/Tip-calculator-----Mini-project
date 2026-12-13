@@ -29,12 +29,16 @@ A simple tip calculator that calculates the tip and total bill, and splits the a
 
 ## Screenshot
 
-![Tip Calculator Screenshot](screenshot.png)
+![Tip Calculator Screenshot](image/tipcalculatorphoto.png)
 
 ## What I Learned
 
-This is my first project! I practiced working with HTML forms, handling user input with JavaScript, and doing calculations.
+Building this was my first real project. It taught me how to handle user input, do calculations in JavaScript, and update the page with the results.
 
 ## Author
 
-Made by **Your Name** - [GitHub](https://github.com/your-username)
+Made by **sabina** - [GitHub](https://github.com/builtby-sabina)
+
+---
+
+Thanks for checking out my first project! Feedback is always welcome. 😊
